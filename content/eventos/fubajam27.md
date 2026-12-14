@@ -2,7 +2,7 @@
 layout: page
 title: "FUBAjam27"
 featured_image: /images/fubajam.png
-date: 2024-12-14
+date: 2026-12-14
 ---
 
 A [Global Game Jam](http://globalgamejam.org/) (GGJ) é um hackathon de 48 horas na qual entusiastas do desenvolvimento de jogos, de iniciantes a experts, aprendem juntos enquanto **criam jogos** a partir de um **tema secreto** revelado no início do evento. O evento ocorre simultaneamente em mais de 70 países; desde 2014, a **FUBAjam** é a sede da Global Game Jam na UFBA, em Salvador. Em 2027 o evento ocorrerá de 29 a 31 de janeiro, no Instituto de Computação da UFBA.

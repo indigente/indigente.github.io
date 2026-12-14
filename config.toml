@@ -1,5 +1,5 @@
 baseURL = 'https://indigente.github.io'
-languageCode = 'pt-br'
+locale = 'pt-br'
 title = 'Indigente'
 theme = "ananke"
 # paginate = 50

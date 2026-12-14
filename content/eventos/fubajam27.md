@@ -15,17 +15,17 @@ Em breve.
 
 Esta programação é provisória e pode sofrer alterações até o dia do evento.
 
-**Dia 1**, 24/01 (sexta-feira)
+**Dia 1**, 29/01 (sexta-feira)
 
 - **18:00**: Credenciamento e boas-vindas
 - **18:30**: Apresentação do evento, divulgação do tema, formação de grupos e definição dos projetos
 
-**Dia 2**, 25/01 (sábado)
+**Dia 2**, 30/01 (sábado)
 
 - **11:00**: Prazo para criar a conta do usuário e a página do jogo
 - **19:00**: Playtesting dos jogos
 
-**Dia 3**, 26/01 (domingo)
+**Dia 3**, 31/01 (domingo)
 
 - **15:00**: envio dos jogos para o site da Global Game Jam
 - **15:00**: apreciação dos jogos
